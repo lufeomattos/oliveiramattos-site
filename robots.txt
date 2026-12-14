@@ -3,10 +3,10 @@ Allow: /
 Disallow: /admin/
 Disallow: /private/
 Disallow: /*.json$
-Disallow: /*.xml$
+Allow: /sitemap.xml
 
 # Crawl delay
 Crawl-delay: 1
 
 # Sitemap
-Sitemap: https://www.oliveiramattos.adv.br/sitemap.xml
+Sitemap: https://oliveiramattos.adv.br/sitemap.xml
