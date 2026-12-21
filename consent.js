@@ -1,5 +1,5 @@
 /*
- * Consentimento de cookies — Oliveira Mattos & Moraes e Silva Advogados Associados
+ * Consentimento de cookies — Oliveira Mattos & Moraes e Silva Advogados
  *
  * O Google Analytics só é carregado depois que o visitante clica em "Aceitar".
  * Sem escolha registrada, ou com recusa, nenhum script do Google é carregado.

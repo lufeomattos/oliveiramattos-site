@@ -4,7 +4,7 @@
 
 ## 1. INTRODUÇÃO
 
-Bem-vindo ao site do escritório **Oliveira Mattos e Moraes e Silva Advogados Associados** ("Escritório", "nós", "nosso"). Ao acessar e utilizar nosso website ("Site"), você concorda em cumprir e estar sujeito a estes Termos de Uso ("Termos").
+Bem-vindo ao site do escritório **Oliveira Mattos e Moraes e Silva Advogados** ("Escritório", "nós", "nosso"). Ao acessar e utilizar nosso website ("Site"), você concorda em cumprir e estar sujeito a estes Termos de Uso ("Termos").
 
 Se você não concorda com estes Termos, por favor, não utilize nosso Site.
 

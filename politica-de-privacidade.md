@@ -4,7 +4,7 @@
 
 ## 1. INTRODUÇÃO
 
-O escritório **Oliveira Mattos e Moraes e Silva Advogados Associados** ("Escritório", "nós", "nosso") reconhece a importância da proteção de dados pessoais de todos os terceiros que se relacionam conosco, sejam eles nossos clientes, parceiros ou simples usuários de nosso website ("Usuários", "você").
+O escritório **Oliveira Mattos e Moraes e Silva Advogados** ("Escritório", "nós", "nosso") reconhece a importância da proteção de dados pessoais de todos os terceiros que se relacionam conosco, sejam eles nossos clientes, parceiros ou simples usuários de nosso website ("Usuários", "você").
 
 Esta Política de Privacidade ("Política") descreve como e por que coletamos, armazenamos, usamos e compartilhamos seus dados pessoais. Ela também explica os direitos que você tem em relação aos seus dados e como pode exercê-los.
 
